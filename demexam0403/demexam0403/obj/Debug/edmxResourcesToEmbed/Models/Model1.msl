@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Хранилище demexam_0403ModelContainer" CdmEntityContainer="demexam_0403Entities">
+    <EntitySetMapping Name="Пользователь">
+      <EntityTypeMapping TypeName="demexam_0403Model.Пользователь">
+        <MappingFragment StoreEntitySet="Пользователь">
+          <ScalarProperty Name="Код" ColumnName="Код" />
+          <ScalarProperty Name="Код_роли" ColumnName="Код_роли" />
+          <ScalarProperty Name="Пароль" ColumnName="Пароль" />
+          <ScalarProperty Name="Логин" ColumnName="Логин" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Роль">
+      <EntityTypeMapping TypeName="demexam_0403Model.Роль">
+        <MappingFragment StoreEntitySet="Роль">
+          <ScalarProperty Name="Код" ColumnName="Код" />
+          <ScalarProperty Name="Название" ColumnName="Название" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Товар">
+      <EntityTypeMapping TypeName="demexam_0403Model.Товар">
+        <MappingFragment StoreEntitySet="Товар">
+          <ScalarProperty Name="Код" ColumnName="Код" />
+          <ScalarProperty Name="Название" ColumnName="Название" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>
